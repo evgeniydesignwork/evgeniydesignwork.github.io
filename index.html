@@ -8,7 +8,7 @@
 <link rel="icon" href="https://evgeniydesignwork.github.io/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://evgeniydesignwork.github.io/apple-touch-icon.png">
 <meta name="theme-color" content="#0e0e10">
-<meta name="description" content="Evgeniy — graphic, motion and UI/UX designer. Pick a direction.">
+<meta name="description" content="Evgeniy — brand, graphic, motion and UI/UX designer. Pick a direction.">
 <style>
   /* Fonts are loaded from the portfolio repo (GitHub Pages serves them with CORS). */
   @font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(https://evgeniydesignwork.github.io/portfolio/fonts/Inter-Regular.woff2) format("woff2")}
@@ -65,7 +65,7 @@
   .sub small{color:var(--dim);font-family:var(--fd);font-size:var(--meta)}
 
   /* direction cards */
-  .dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;flex:1}
+  .dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px;flex:1}
   .dir{position:relative;display:flex;flex-direction:column;gap:22px;min-height:360px;padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg2);overflow:hidden;transition:border-color .25s,transform .35s var(--ease),background .25s}
   .dir::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,var(--accent-soft),transparent 60%);opacity:0;transition:opacity .35s}
   .dir:hover,.dir:focus-visible{border-color:rgba(255,59,13,.55);transform:translateY(-4px)}
@@ -90,10 +90,12 @@
   .ico{position:relative;display:block;height:170px;animation:float 5s ease-in-out infinite}
   .ico .spin{display:block;height:100%;transform-style:preserve-3d;transition:transform 1.1s var(--ease)}
   .ico img{display:block;height:100%;width:auto;animation:turn 8s infinite;filter:drop-shadow(0 18px 34px rgba(255,59,13,.28))}
-  .dir:nth-child(2) .ico img{animation-delay:-2.7s}
-  .dir:nth-child(3) .ico img{animation-delay:-5.4s}
-  .dir:nth-child(2) .ico{animation-delay:-1.6s}
-  .dir:nth-child(3) .ico{animation-delay:-3.2s}
+  .dir:nth-child(2) .ico img{animation-delay:-2s}
+  .dir:nth-child(3) .ico img{animation-delay:-4s}
+  .dir:nth-child(4) .ico img{animation-delay:-6s}
+  .dir:nth-child(2) .ico{animation-delay:-1.2s}
+  .dir:nth-child(3) .ico{animation-delay:-2.4s}
+  .dir:nth-child(4) .ico{animation-delay:-3.6s}
   .dir:hover .ico .spin,.dir:focus-visible .ico .spin{transform:rotateY(360deg) scale(1.06)}
   @keyframes turn{
     0%{transform:rotateY(-20deg) rotateZ(-2deg);animation-timing-function:ease-in-out}
@@ -108,6 +110,7 @@
   footer .wrap{color:var(--dim);font-size:var(--h5)}
   footer .row{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:22px}
 
+  @media (max-width:1100px) and (min-width:901px){.dirs{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:900px){
     .dirs{grid-template-columns:1fr}
     .dir{min-height:0;display:grid;grid-template-columns:1fr 150px;grid-template-areas:"top top" "info art";gap:18px}
@@ -154,29 +157,41 @@ html,body{overflow-x:clip}
 
 <main class="intro">
   <div class="wrap">
-    <div class="eyebrow">Graphic · Motion · UI/UX</div>
-    <h1 class="fit"><em>One designer,</em><em>three directions.</em><em><span>Pick the one you need.</span></em></h1>
+    <div class="eyebrow">Brand · Graphic · Motion · UI/UX</div>
+    <h1 class="fit"><em>One designer,</em><em>four directions.</em><em><span>Pick the one you need.</span></em></h1>
     <div class="sub">
-      <p>Hi, I'm Evgeniy. I make brand graphics, motion and interfaces — each direction has its own portfolio with selected work.</p>
+      <p>Hi, I'm Evgeniy. I make brand identities, graphics, motion and interfaces — each direction has its own portfolio with selected work.</p>
       <small>Choose a direction ↓</small>
     </div>
 
     <nav class="dirs" aria-label="Portfolio directions">
       <!-- Замените href на адреса ваших лендингов -->
+      <a class="dir" href="https://evgeniydesignwork.github.io/brand/">
+        <div class="top"><span class="num">01 / Brand</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="art" aria-hidden="true">
+          <span class="ico"><span class="spin"><img src="img/icon-brand.webp" alt="Glass registered-trademark sign"></span></span>
+        </div>
+        <div class="info">
+          <h2>Brand</h2>
+          <p>Identities, logo systems and brandbooks — brands that hold together everywhere.</p>
+          <div class="tags"><span class="tag">Identity</span><span class="tag">Logo</span><span class="tag">Brandbook</span></div>
+        </div>
+      </a>
+
       <a class="dir" href="https://evgeniydesignwork.github.io/graphic-portfolio/">
-        <div class="top"><span class="num">01 / Graphic</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="top"><span class="num">02 / Graphic</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <div class="art" aria-hidden="true">
           <span class="ico"><span class="spin"><img src="img/icon-graphic.webp" alt="Glass pen nib"></span></span>
         </div>
         <div class="info">
           <h2>Graphic</h2>
-          <p>Brand identity, banners, social and print — visuals that stop the scroll.</p>
-          <div class="tags"><span class="tag">Identity</span><span class="tag">Banners</span><span class="tag">Social</span></div>
+          <p>Banners, social, campaign visuals and print — visuals that stop the scroll.</p>
+          <div class="tags"><span class="tag">Banners</span><span class="tag">Social</span><span class="tag">Print</span></div>
         </div>
       </a>
 
       <a class="dir" href="https://evgeniydesignwork.github.io/motion/">
-        <div class="top"><span class="num">02 / Motion</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="top"><span class="num">03 / Motion</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <div class="art" aria-hidden="true">
           <span class="ico"><span class="spin"><img src="img/icon-motion.webp" alt="Glass play icon"></span></span>
         </div>
@@ -188,7 +203,7 @@ html,body{overflow-x:clip}
       </a>
 
       <a class="dir" href="https://evgeniydesignwork.github.io/portfolio/">
-        <div class="top"><span class="num">03 / UI/UX</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="top"><span class="num">04 / UI/UX</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
         <div class="art" aria-hidden="true">
           <span class="ico"><span class="spin"><img src="img/icon-uiux.webp" alt="Glass cursor"></span></span>
         </div>
@@ -202,7 +217,7 @@ html,body{overflow-x:clip}
   </div>
 </main>
 
-<footer><div class="wrap"><div class="row"><span>© 2026 Evgeniy</span><span>Graphic · Motion · UI/UX</span></div></div></footer>
+<footer><div class="wrap"><div class="row"><span>© 2026 Evgeniy</span><span>Brand · Graphic · Motion · UI/UX</span></div></div></footer>
 
 <script>
 /* falling accent squares — same as the portfolio */
