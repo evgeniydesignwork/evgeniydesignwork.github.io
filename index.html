@@ -268,8 +268,15 @@ html,body{overflow-x:clip}
 @media (min-width:901px){
   .dirs{flex:none}
   .dir{min-height:0;gap:18px}
-  .art{flex:none;height:200px;min-height:0}
-  .ico{height:150px}
+  .art{flex:none;height:170px;min-height:0}
+  .ico{height:120px}
+  .dir{padding:24px 22px}
+  .art{margin:0 -22px}
+  .tags{flex-wrap:nowrap;gap:4px}
+  .tag{padding:6px 7px;white-space:nowrap;flex-shrink:0}
+}
+@media (min-width:901px) and (max-width:1239px){
+  .dirs{grid-template-columns:repeat(2,1fr)}
   .info{display:flex;flex-direction:column;flex:1}
   .info p{min-height:calc(1.55em * 3)}
   .info .tags{margin-top:16px}
