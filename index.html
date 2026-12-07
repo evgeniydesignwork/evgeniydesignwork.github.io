@@ -131,7 +131,7 @@
 h1.fit span,h2.fit span{animation:accentPulse 5.5s ease-in-out infinite}
 @keyframes accentPulse{
   0%,54%{color:var(--muted);text-shadow:0 0 0 rgba(255,59,13,0)}
-  72%,78%{color:var(--accent);text-shadow:0 0 28px rgba(255,59,13,.35)}
+  72%,78%{color:var(--accent);text-shadow:0 0 .27em rgba(255,59,13,.35)}
   96%,100%{color:var(--muted);text-shadow:0 0 0 rgba(255,59,13,0)}
 }
 @media (prefers-reduced-motion:reduce){h1.fit span,h2.fit span{animation:none}}
@@ -139,6 +139,10 @@ h1.fit span,h2.fit span{animation:accentPulse 5.5s ease-in-out infinite}
 /* sticky header */
 html,body{overflow-x:clip}
 .nav{position:sticky!important;top:0;z-index:50!important}
+
+/* header-to-hero gap applied from first paint (no jump) */
+html body .intro{padding-top:56px}
+@media (max-width:860px){html body .intro{padding-top:40px}}
 </style>
 </head>
 <body>
@@ -274,6 +278,9 @@ html,body{overflow-x:clip}
   .art{margin:0 -22px}
   .tags{flex-wrap:nowrap;gap:4px}
   .tag{padding:6px 7px;white-space:nowrap;flex-shrink:0}
+  /* tags sit on one line across all cards, whatever the text length */
+  .info{display:flex;flex-direction:column;flex:1}
+  .info .tags{margin-top:auto;padding-top:18px}
 }
 @media (min-width:901px) and (max-width:1239px){
   .dirs{grid-template-columns:repeat(2,1fr)}
